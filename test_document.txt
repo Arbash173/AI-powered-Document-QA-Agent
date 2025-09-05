@@ -1,0 +1,46 @@
+# Test Document for Document Q&A System
+
+This is a sample document to test the Document Q&A System with LangGraph.
+
+## Introduction
+
+The Document Q&A System is a comprehensive solution that allows users to upload documents and ask questions about them using advanced AI technology. The system uses LangGraph for workflow orchestration and provides accurate answers with proper source citations.
+
+## Key Features
+
+1. **Multi-format Support**: The system can process PDF, DOCX, and TXT files
+2. **Intelligent Chunking**: Documents are intelligently split into overlapping chunks for better context
+3. **Vector Search**: Uses FAISS for efficient semantic search across document chunks
+4. **Source Citations**: Every answer includes proper citations with page numbers
+5. **Conversation Context**: Maintains conversation history for follow-up questions
+6. **Local Processing**: All processing happens locally using Ollama for privacy
+
+## Technical Architecture
+
+The system consists of several key components:
+
+- **Backend**: FastAPI application with LangGraph workflow
+- **Frontend**: React application with TypeScript
+- **Vector Store**: FAISS for similarity search
+- **LLM**: Ollama with llama3.1:8b model
+- **Embeddings**: Sentence Transformers for text embeddings
+
+## Workflow
+
+1. User uploads a document
+2. System processes and chunks the document
+3. Chunks are embedded and stored in vector database
+4. User asks a question
+5. System retrieves relevant chunks using semantic search
+6. LLM generates answer with citations
+7. Answer is returned with confidence score
+
+## Benefits
+
+- **Privacy**: All data stays on your local machine
+- **Cost-effective**: No API costs, completely free to use
+- **Accurate**: Advanced retrieval and generation capabilities
+- **User-friendly**: Modern, responsive interface
+- **Scalable**: Can handle multiple documents and complex queries
+
+This document serves as a test case for the Document Q&A System and demonstrates the capabilities of the LangGraph workflow orchestration.
